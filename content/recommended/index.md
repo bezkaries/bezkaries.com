@@ -69,14 +69,14 @@ body_class: recommended
 <div class="product-item">
     <div class="image-wrapper"><a href="https://forms.gle/qg7dGH3tY9XyexDj9"><img src="/images/recommended/education/oral_restrictions.jpg" alt="Уебинар Орални рестрикции"></a></div>
     <h3><a href="https://forms.gle/qg7dGH3tY9XyexDj9">Уебинар Орални рестрикции</a></h3>
-    <div class="product-item-description">С участието на консултант по кърмене Йоанна Рачовска. За достъп пишете на имейл info@bezkaries.com</div>
+    <div class="product-item-description">С участието на консултант по кърмене Йоанна Рачовска</div>
     <p><a class="button" href="https://forms.gle/qg7dGH3tY9XyexDj9">Цена 20EUR</a></p>
   </div>
 
   <div class="product-item">
     <div class="image-wrapper"><a href="https://forms.gle/re13uPZxMo6mQywY8"><img src="/images/recommended/education/weaning_feeding.jpg" alt="Уебинар Захранване и хранене на малкото дете"></a></div>
     <h3><a href="https://forms.gle/re13uPZxMo6mQywY8">Уебинар Захранване и хранене на малкото дете</a></h3>
-    <div class="product-item-description">С участието акушерка и консултант по кърмене Йоанна Рачовска. За достъп пишете на имейл info@bezkaries.com</div>
+    <div class="product-item-description">С участието акушерка и консултант по кърмене Йоанна Рачовска</div>
     <p><a class="button" href="https://forms.gle/re13uPZxMo6mQywY8">Цена 20EUR</a></p>
   </div>
 
