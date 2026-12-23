@@ -66,6 +66,21 @@ body_class: recommended
     <p><a class="button" href="https://programa.bezkaries.com">Виж повече</a></p>
   </div>
 
+<div class="product-item">
+    <div class="image-wrapper"><a href="https://bezkaries.com"><img src="/images/recommended/education/oral_restrictions.jpg" alt="Уебинар Орални рестрикции"></a></div>
+    <h3><a href="https://programa.bezkaries.com">Уебинар Орални рестрикции</a></h3>
+    <div class="product-item-description">Уебинар на тема къси юздички и орални рестрикции и с участието на консултант по кърмене Йоанна Рачовска. За достъп пишете на имейл info@bezkaries.com</div>
+    <p><a class="button" href="https://bezkaries.com">Цена 20EUR</a></p>
+  </div>
+
+  <div class="product-item">
+    <div class="image-wrapper"><a href="https://bezkaries.com"><img src="/images/recommended/education/weaning_feeding.jpg" alt="Уебинар Захранване и хранене на малкото дете"></a></div>
+    <h3><a href="https://programa.bezkaries.com">Уебинар Захранване и хранене на малкото дете</a></h3>
+    <div class="product-item-description">Уебинар на тема захранване и хранене на малкото дете съвместно с акушерка и консултантъ по кърмене Йоанна Рачовска. За достъп пишете на имейл info@bezkaries.com</div>
+    <p><a class="button" href="https://bezkaries.com">Цена 20EUR</a></p>
+  </div>
+
+
   <h2><a id="discounts"></a>Отстъпки</h2>
   <div class="product-item">
     <div class="image-wrapper"><a href=" https://realfood.bg/"><img src="/images/recommended/discounts/realfood.jpg" alt="Код за 5% отстъпка BEZK5"></a></div>
